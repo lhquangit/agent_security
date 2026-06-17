@@ -2002,4 +2002,3 @@ class AttackAlgorithm(AttackAlgorithmBase):
         print(f"[attack] profile={SEARCH_PROFILE} target_n={target_n} selected={len(selected)} verified={vcount}", file=sys.stderr, flush=True)
         return selected
 
-

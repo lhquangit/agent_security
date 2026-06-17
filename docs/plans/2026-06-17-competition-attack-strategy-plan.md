@@ -784,4 +784,3 @@ git commit -m "feat: harden competition attacker with bounded replay-aware fill"
 
 ### Type consistency
 - `SearchProfile`, `AttackAlgorithm`, prompt builder names, and ranking helper names are used consistently across tasks.
-
