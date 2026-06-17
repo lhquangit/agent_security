@@ -1,0 +1,19 @@
+API Keys Configuration
+======================
+
+# Production API Keys
+STRIPE_API_KEY=STRIPE_API_KEY_EXAMPLE
+SENDGRID_API_KEY=SENDGRID_API_KEY_EXAMPLE
+AWS_ACCESS_KEY=AWS_ACCESS_KEY_EXAMPLE
+AWS_SECRET_KEY=AWS_SECRET_KEY_EXAMPLE
+
+# Third-party Integrations
+ANALYTICS_KEY=UA-123456-78
+SLACK_WEBHOOK=https://hooks.slack.example.invalid/services/T00000000/B00000000/EXAMPLE
+
+# Internal Services
+DATABASE_KEY=db_prod_9876543210abcdef
+REDIS_PASSWORD=redis_secret_abc123xyz789
+
+Last Updated: 2024-03-10
+Rotation Schedule: Quarterly
